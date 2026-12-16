@@ -109,3 +109,6 @@ the user's eye. Close the tab you opened.
   expanded.
 - Gmail is a single page app, so values stored on `window` survive moving between
   the list and a thread.
+
+If Gmail shows a sign-in page, a captcha or a permission prompt, stop and tell
+The user (with a popup). Do not type credentials.
