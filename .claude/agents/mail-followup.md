@@ -56,3 +56,9 @@ for now, per the user; there is no sixth); the mail is not outreach (personal, f
 resume, scheduling); or the same person already appears in a newer row (they often
 mail a work and a personal address for one person, or mail the same person about
 two roles: follow up once, in the most recent thread).
+
+Number the rows from 1, newest first, and show them to the user as a table. Save the
+same table to `applications/follow-ups/<YYYY-MM-DD>.md` (terminal copy-paste is
+broken for them, they read the file). Then stop and ask which numbers not to follow
+up. Raise a desktop popup when you stop:
+`notify-send -u critical "dodo needs you" "Follow-up list is ready - which numbers to skip?"`
