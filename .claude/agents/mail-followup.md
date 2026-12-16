@@ -88,3 +88,24 @@ For each mail to follow up:
 When all drafts exist, open `#drafts`, confirm the count matches, and report:
 which rows got a draft, which were skipped and why, and anything that needs
 the user's eye. Close the tab you opened.
+
+## Gmail mechanics that work
+
+- `get_page_text` on the Sent list returns all 50 rows of the page (recipient short
+  name, subject, snippet, date, Inbox label, message count). It keeps returning the
+  list even after a thread is open, so do not use it for thread bodies.
+- Full addresses are in the list rows:
+  `[...row.querySelectorAll('.yW span[email]')].map(s => s.getAttribute('email'))`
+  for each `div[role="main"] tr.zA`.
+- `javascript_tool` output is cut at about 1000 characters. Store results on
+  `window` and return them in slices of 950 characters, several slices per
+  `browser_batch` call.
+- A thread cannot be opened by putting its legacy thread id in the URL. Open it by
+  clicking the row (dispatch mousedown, mouseup, click on the row's `.bog` element
+  after `scrollIntoView`, or click it by coordinate).
+- In an open thread, each message is a `div[role="listitem"]` under
+  `div[role="main"]`: sender in `.gD[email]`, date in `.g3[title]`, body in `.a3s`.
+  Older messages in a thread are collapsed and only give a snippet; the last one is
+  expanded.
+- Gmail is a single page app, so values stored on `window` survive moving between
+  the list and a thread.
