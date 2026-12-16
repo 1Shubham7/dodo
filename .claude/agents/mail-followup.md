@@ -46,3 +46,9 @@ For every thread in scope, record:
     label or a message count; open the thread when unsure)
   - `followed up Nx` - the user has already followed up N times with no reply
 - **Suggest**: `follow up` or `skip`, with the reason when it is skip.
+
+Suggest skip when: the other side replied and the next move is theirs or the thread
+is closed (rejection, role filled); the mail is not outreach (personal, forwarding someone else's
+resume, scheduling); or the same person already appears in a newer row (they often
+mail a work and a personal address for one person, or mail the same person about
+two roles: follow up once, in the most recent thread).
