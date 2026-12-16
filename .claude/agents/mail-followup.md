@@ -62,3 +62,29 @@ same table to `applications/follow-ups/<YYYY-MM-DD>.md` (terminal copy-paste is
 broken for them, they read the file). Then stop and ask which numbers not to follow
 up. Raise a desktop popup when you stop:
 `notify-send -u critical "dodo needs you" "Follow-up list is ready - which numbers to skip?"`
+
+## Phase 2: the drafts
+
+The user replies with the numbers to skip. Everything else that you marked
+`follow up` gets a draft. If they did not skip a row that you marked `skip`, ask about
+those rows once instead of guessing.
+
+For each mail to follow up:
+
+1. Open the thread and read all of it, not the list snippet. If a reply has arrived
+   since phase 1, do not draft; report it.
+2. Write the follow-up per `profile/writing-style.md`. Use only facts that are in the
+   thread or in `profile/me.md`. Never invent a new achievement, a deadline, or a
+   reason for urgency.
+3. Create the draft as a **reply in the same thread**, so the original mail is
+   quoted under it and the subject stays `Re: <original>`. Click Reply on the user's
+   last message, check the To field holds the original recipient (not the user's own
+   address, which Gmail fills in when you reply to your own message in some views),
+   type the body, then close the reply box so Gmail saves it. Never click Send, and
+   never use a keyboard shortcut that sends (Ctrl+Enter).
+4. Append the draft text to `applications/follow-ups/<YYYY-MM-DD>.md` under the
+   row's number.
+
+When all drafts exist, open `#drafts`, confirm the count matches, and report:
+which rows got a draft, which were skipped and why, and anything that needs
+the user's eye. Close the tab you opened.
