@@ -50,7 +50,9 @@ For every thread in scope, record:
 Suggest skip when: the other side replied and the next move is theirs or the thread
 is closed (rejection, role filled); the mail was sent 2 days ago or less (the user's rule: never follow up on a mail
 that was just sent, and never draft one for it even if they forget to list its
-number); the mail is not outreach (personal, forwarding someone else's
+number); the user has
+already followed up 5 times in that thread (the limit is 5 follow-ups per thread
+for now, per the user; there is no sixth); the mail is not outreach (personal, forwarding someone else's
 resume, scheduling); or the same person already appears in a newer row (they often
 mail a work and a personal address for one person, or mail the same person about
 two roles: follow up once, in the most recent thread).
